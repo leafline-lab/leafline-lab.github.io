@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orcana Tarot（オルカナタロット）｜先行テスター募集・アプリ案内</title>
+  <meta
+    name="description"
+    content="78枚描き下ろしオリジナルペンギン版タロットと、丁寧なオルカ＆やさしい友達口調のルミカが寄り添うタロットアプリ『Orcana Tarot』。手元のタロット読み解き・振り返りメモ・24時間後通知対応。Android先行テスター募集中。"
+  >
+
+  <!-- OGP / X (Twitter) カード -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://leafline-lab.github.io/orcana-tarot/">
+  <meta property="og:title" content="Orcana Tarot（オルカナタロット）｜先行テスター募集">
+  <meta
+    property="og:description"
+    content="78枚オリジナルペンギン版×2人の占い師（オルカ・ルミカ）。手元のタロット読み解き＆24時間後の振り返り通知つき。テスト限定でペンギン版7日間アンロック延長中。"
+  >
+  <meta property="og:image" content="https://leafline-lab.github.io/orcana-tarot/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Orcana Tarot（オルカナタロット）｜先行テスター募集">
+  <meta
+    name="twitter:description"
+    content="78枚オリジナルペンギン版×2人の占い師。Androidクローズドテスター募集中（テスト限定7日間アンロック特典つき）。"
+  >
+  <meta name="twitter:image" content="https://leafline-lab.github.io/orcana-tarot/images/og-image.png">
+
+  <link rel="icon" type="image/png" href="./images/app-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="nav-brand">
+        <img src="./images/app-icon.png" alt="Orcana Tarot アプリアイコン" class="brand-icon" width="36" height="36">
+        <span class="brand-name">Orcana Tarot</span>
+      </a>
+      <nav class="header-nav" aria-label="ページ内ナビゲーション">
+        <a href="#features">アプリの特徴</a>
+        <a href="#howto">お願いしたいこと</a>
+        <a href="#faq">よくある質問</a>
+        <a href="#install" class="header-cta" id="nav-join-cta">テストに参加する</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ヒーロー -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-eyebrow">EARLY ACCESS / 先行テスター募集中</p>
+          <h1 class="hero-title">毎日の気持ちにそっと寄り添う、<br>やさしいタロット体験。</h1>
+          <p class="hero-lead">
+            <strong>Orcana Tarot</strong> は、78枚のオリジナルペンギン版タロットと2人の占い師（オルカ・ルミカ）が、
+            日々の悩みや気持ちをやわらかく読み解く無料タロットアプリです。
+            現在、Google Play 正式公開に向けて Android 先行テスターさんを募集しています。
+          </p>
+          <div class="hero-actions">
+            <a href="#install" class="btn btn-primary" id="hero-join-btn">Android テストに参加する</a>
+            <a href="#howto" class="btn btn-secondary" id="hero-howto-btn">テストでお願いしたいこと</a>
+          </div>
+          <div class="hero-perk">
+            <span class="hero-perk-tag">テスト限定特典</span>
+            <span>
+              広告視聴によるペンギンデザインタロットカードのアンロック期間を、
+              テスト期間限定で <strong>24時間 → 7日間</strong> に延長しています。
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="card-fan">
+            <img
+              src="./images/card-star-penguin.webp"
+              alt="オリジナルペンギンタロット：星（THE STAR）"
+              class="tarot-card tarot-card--left"
+              width="200"
+              height="297"
+            >
+            <img
+              src="./images/card-sun-penguin.webp"
+              alt="オリジナルペンギンタロット：太陽（THE SUN）"
+              class="tarot-card tarot-card--right"
+              width="200"
+              height="300"
+            >
+            <img
+              src="./images/card-fool-penguin.webp"
+              alt="オリジナルペンギンタロット：愚者（THE FOOL）"
+              class="tarot-card tarot-card--center"
+              width="214"
+              height="321"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- アプリの特徴 & 2人の占い師 -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">FEATURES</p>
+          <h2 class="section-title">その日の気分で選べる、2人の占い師と2つのデッキ</h2>
+          <p class="section-desc">
+            タロットが初めての方にもわかりやすい日本語で、結果をチャットのように読めて、そのまま振り返りメモを残せます。
+          </p>
+        </div>
+
+        <div class="tellers-grid">
+          <article class="teller-card">
+            <img
+              src="./images/orca.webp"
+              alt="シャチモチーフの占い師 オルカ"
+              class="teller-portrait"
+              width="128"
+              height="156"
+              loading="lazy"
+            >
+            <div>
+              <p class="teller-role">シャチモチーフ・丁寧語</p>
+              <h3 class="teller-name">オルカ</h3>
+              <p class="teller-text">
+                静かに深く読み解く占い師。透明感のある落ち着いた言葉で、気持ちを整理するヒントを届けます。
+              </p>
+              <p class="teller-quote">「本質へ静かに立ち返るタイミングです。」</p>
+            </div>
+          </article>
+
+          <article class="teller-card">
+            <img
+              src="./images/lumika.webp"
+              alt="ペンギンモチーフの占い師 ルミカ"
+              class="teller-portrait"
+              width="128"
+              height="156"
+              loading="lazy"
+            >
+            <div>
+              <p class="teller-role">ペンギンモチーフ・友達口調</p>
+              <h3 class="teller-name">ルミカ</h3>
+              <p class="teller-text">
+                そっと隣で一緒に考えてくれるやさしい友達占い師。むずかしい言葉を噛み砕いて寄り添います。
+              </p>
+              <p class="teller-quote">「いちばん大事なことを思い出すタイミングかも。」</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="feature-split">
+          <div class="feature-list">
+            <div class="feature-item">
+              <h3>1枚引き・3枚引き・ヘキサグラム7枚引きに対応</h3>
+              <p>「今日（16時以降は明日）」「一週間で」「一カ月で」の期間に合わせて、ぴったりのスプレッドで占えます。</p>
+            </div>
+            <div class="feature-item">
+              <h3>手元の物理タロットも読み解ける</h3>
+              <p>ご自身のタロットカードで引いた結果をアプリに入力すると、オルカやルミカが解説し、履歴に保存できます。</p>
+            </div>
+            <div class="feature-item">
+              <h3>24時間後の振り返り通知＆メモ</h3>
+              <p>リーディング結果に気づきや出来事をメモとして残せます。期間が終わる頃に通知が届くので、自然に振り返りが続きます。</p>
+            </div>
+          </div>
+
+          <div class="deck-compare">
+            <p class="deck-compare-label">78枚カード図鑑で2つの世界観を比較</p>
+            <div class="deck-pair">
+              <figure>
+                <img
+                  src="./images/card-fool-penguin.webp"
+                  alt="ペンギンオリジナル版の愚者"
+                  width="150"
+                  height="225"
+                  loading="lazy"
+                >
+                <figcaption>オリジナルペンギン版</figcaption>
+              </figure>
+              <figure>
+                <img
+                  src="./images/card-fool-classic.webp"
+                  alt="クラシック版の愚者"
+                  width="150"
+                  height="225"
+                  loading="lazy"
+                >
+                <figcaption>クラシック版</figcaption>
+              </figure>
+            </div>
+            <p class="deck-compare-note">大アルカナ・小アルカナ全78枚を収録しています。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 参加・インストール方法 -->
+    <section class="section section--alt" id="install">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">HOW TO JOIN</p>
+          <h2 class="section-title">テスト参加・インストール方法</h2>
+          <p class="section-desc">
+            お使いのスマートフォンを選んで、2ステップでインストールできます（所要時間：約1分）。
+          </p>
+        </div>
+
+        <div class="os-tabs" role="tablist" aria-label="対応OSの切り替え">
+          <button
+            type="button"
+            class="os-tab"
+            id="tab-android"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panel-android"
+          >
+            Android の方（募集中）
+          </button>
+          <button
+            type="button"
+            class="os-tab"
+            id="tab-iphone"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-iphone"
+          >
+            iPhone の方
+          </button>
+        </div>
+
+        <!-- Android パネル -->
+        <div
+          class="install-panel"
+          id="panel-android"
+          role="tabpanel"
+          aria-labelledby="tab-android"
+        >
+          <div class="step-cards">
+            <div class="step-card">
+              <div>
+                <span class="step-num">STEP 01</span>
+                <h3>Google グループに参加する</h3>
+                <p>
+                  下のボタンからテスター用 Google グループを開き、<strong>「グループに参加」</strong> をタップしてください。
+                  メールアドレスは他の参加者には公開されません。
+                </p>
+              </div>
+              <a
+                href="https://groups.google.com/g/orcana-android-testers"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                id="btn-android-group"
+              >
+                Google グループに参加する
+              </a>
+            </div>
+
+            <div class="step-card">
+              <div>
+                <span class="step-num">STEP 02</span>
+                <h3>テスター登録 → インストール</h3>
+                <p>
+                  グループ参加後、下のボタンからテスト参加ページを開き、<strong>「テスターになる」</strong> を押してから
+                  Google Play よりインストールしてください。
+                </p>
+              </div>
+              <a
+                href="https://play.google.com/apps/testing/com.leaflinelab.orcanatarot"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                id="btn-android-optin"
+              >
+                テスト参加ページを開く
+              </a>
+            </div>
+          </div>
+
+          <p class="install-note">
+            ※ Google Play で使用している Google アカウントと、Google グループへ参加するアカウントは<strong>同じアカウント</strong>をご利用ください。
+            テスト参加ページで「テスターになる」完了後、数分たってから Google Play に表示される場合があります。
+          </p>
+        </div>
+
+        <!-- iPhone パネル -->
+        <div
+          class="install-panel"
+          id="panel-iphone"
+          role="tabpanel"
+          aria-labelledby="tab-iphone"
+          hidden
+        >
+          <div class="step-cards">
+            <div class="step-card">
+              <div>
+                <span class="step-num">STEP 01</span>
+                <h3>TestFlight アプリをインストール</h3>
+                <p>
+                  Apple 公式のテスト配信アプリ <strong>TestFlight</strong> を App Store からインストールしてください（すでに入っている方は STEP 02 へ）。
+                </p>
+              </div>
+              <a
+                href="https://apps.apple.com/jp/app/testflight/id899247664"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                id="btn-iphone-testflight"
+              >
+                TestFlight をインストール
+              </a>
+            </div>
+
+            <div class="step-card">
+              <div>
+                <span class="step-num">STEP 02</span>
+                <h3>招待リンクからアプリを開く</h3>
+                <p>
+                  下の招待ページを開き、TestFlight 内で <strong>「インストール」</strong> を選択してください。Google グループへの参加は不要です。
+                </p>
+              </div>
+              <a
+                href="https://testflight.apple.com/join/sRxhrzmN"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                id="btn-iphone-invite"
+              >
+                TestFlight 招待リンクを開く
+              </a>
+            </div>
+          </div>
+
+          <p class="install-note">
+            ※ iPhone 版は App Store のベータ審査状況により、一時的に最新ビルドの公開をお待ちいただく場合があります。あらかじめご了承ください。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- テストでお願いしたいこと（24時間後通知サイクル） -->
+    <section class="section" id="howto">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">TESTING GUIDE</p>
+          <h2 class="section-title">テストでお願いしたいこと（1回30秒）</h2>
+          <p class="section-desc">
+            Google Play の正式公開には、12名以上のテスターさんに14日間アプリを使っていただく必要があります。
+            24時間後に届く振り返り通知をきっかけに、ゆるく続けていただけるととても助かります。
+          </p>
+        </div>
+
+        <div class="mission-grid">
+          <div class="mission-step">
+            <span class="mission-index">1</span>
+            <h3>通知を許可して1枚引き</h3>
+            <p>初回起動時に「通知を許可」にして、「今日」の1枚引きを試してみてください。</p>
+          </div>
+          <div class="mission-step">
+            <span class="mission-index">2</span>
+            <h3>24時間後に通知が届く</h3>
+            <p>翌日の同じ時間帯に、振り返りリマインド通知が届きます。</p>
+          </div>
+          <div class="mission-step">
+            <span class="mission-index">3</span>
+            <h3>振り返り＆次の1枚引き</h3>
+            <p>通知をタップして結果を見返したり、ひとことメモを残して、また1枚引いてみてください。</p>
+          </div>
+          <div class="mission-step">
+            <span class="mission-index">4</span>
+            <h3>14日間で3〜4回くり返す</h3>
+            <p>この流れを14日間のあいだに3〜4回ほど体験していただけたらバッチリです。</p>
+          </div>
+        </div>
+
+        <div class="mission-tips">
+          <ul>
+            <li>余裕があれば、<strong>「一週間で（3枚引き）」「一カ月で（ヘキサグラム7枚引き）」「自分のカードで読む」「78枚カード図鑑」</strong>もぜひ覗いてみてください。</li>
+            <li>通知は<strong>最後に占った期間</strong>に合わせてスケジュールされるため、翌日に24時間後通知を試したいときは、最後に「今日」を占っておくと翌日に届きます。</li>
+            <li>Google Play の審査条件上、インストールから <strong>14日間はアプリをアンインストールせず残していただける</strong>と大変助かります。</li>
+          </ul>
+        </div>
+
+        <div class="feedback-box" id="feedback">
+          <div>
+            <h3>ご感想・気づいたことがあれば教えてください</h3>
+            <p id="feedback-desc">
+              「ここが分かりにくい」「通知が届いた／届かなかった」など、ひとことでも改善の大きなヒントになります。
+            </p>
+          </div>
+          <a
+            href="#feedback"
+            class="btn btn-disabled"
+            id="btn-feedback-form"
+            aria-disabled="true"
+          >
+            感想フォーム準備中（X のリプ・DM で受付中）
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ご注意 -->
+    <section class="section section--alt" id="notes">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">NOTES &amp; PRIVACY</p>
+          <h2 class="section-title">ご注意・プライバシーについて</h2>
+        </div>
+        <ul class="notice-list">
+          <li>アプリは現在開発中のため、不具合・表示崩れ・仕様変更などが発生する場合があります。</li>
+          <li>テスト期間限定で、広告視聴によるペンギンデザインタロットのアンロック期間を <strong>24時間 → 7日間</strong> に延長しています。</li>
+          <li>Android 版で使用する Google グループは、<strong>メンバー一覧やメールアドレスを他の参加者が閲覧できない設定</strong>で運用しています。</li>
+          <li>iPhone 版は TestFlight の公開リンクから参加するため、参加者の名前やメールアドレスは他のテスターには表示されず、開発者側にも共有されません。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- よくある質問 -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">FAQ</p>
+          <h2 class="section-title">よくある質問</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Q. Google グループに参加すると、他の人にメールアドレスが見えますか？</summary>
+            <div class="faq-answer">
+              A. 見えません。メンバー一覧やメールアドレスが参加者同士に公開されないよう、グループ設定を制限して運用しています。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Q. Google グループに参加したらすぐにインストールできますか？</summary>
+            <div class="faq-answer">
+              A. はい。Google グループへ参加後、同じ Google アカウントのまま「Google Play テスト参加ページ」を開き、「テスターになる」を選択するとインストールできるようになります。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Q. 14日間、毎日アプリを開く必要がありますか？</summary>
+            <div class="faq-answer">
+              A. 毎日でなくても大丈夫です。インストールしたまま14日間残していただき、24時間後通知などをきっかけに 3〜4 回ほど触っていただければ十分です。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Q. Android と iPhone で機能に違いはありますか？</summary>
+            <div class="faq-answer">
+              A. 基本的には同じ機能をご利用いただけます。Android は Google Play のクローズドテスト版、iPhone は TestFlight 版でのご提供です。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Q. iPhone でも Google グループに参加する必要がありますか？</summary>
+            <div class="faq-answer">
+              A. ありません。Apple が提供している TestFlight アプリからそのままご参加いただけます。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Q. テスト参加をやめたい場合はどうすればいいですか？</summary>
+            <div class="faq-answer">
+              A. Android の場合は Google グループを退会し、アプリをアンインストールしてください。iPhone の場合は TestFlight からテストを停止するか、アプリをアンインストールしてください。
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Leafline Lab / Orcana Tarot</p>
+      <div class="footer-links">
+        <a href="https://leafline-lab.github.io/privacy-policy.html" id="footer-privacy-link">プライバシーポリシー</a>
+        <a href="#top">ページの先頭へ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      // ▼ Google フォーム作成後、ここに URL を貼るだけで感想ボタンが有効化されます
+      const FEEDBACK_FORM_URL = '';
+
+      if (FEEDBACK_FORM_URL) {
+        const btn = document.getElementById('btn-feedback-form');
+        btn.href = FEEDBACK_FORM_URL;
+        btn.target = '_blank';
+        btn.rel = 'noopener noreferrer';
+        btn.classList.remove('btn-disabled');
+        btn.classList.add('btn-primary');
+        btn.removeAttribute('aria-disabled');
+        btn.textContent = '感想・不具合を送る（1分アンケート）';
+      }
+
+      // Android / iPhone タブ切り替え
+      const tabs = [
+        { tab: document.getElementById('tab-android'), panel: document.getElementById('panel-android') },
+        { tab: document.getElementById('tab-iphone'), panel: document.getElementById('panel-iphone') },
+      ];
+
+      function activateTab(activeIdx) {
+        tabs.forEach((item, idx) => {
+          const isSelected = idx === activeIdx;
+          item.tab.setAttribute('aria-selected', String(isSelected));
+          item.panel.hidden = !isSelected;
+        });
+      }
+
+      tabs.forEach((item, idx) => {
+        item.tab.addEventListener('click', () => activateTab(idx));
+      });
+    })();
+  </script>
+</body>
+</html>
