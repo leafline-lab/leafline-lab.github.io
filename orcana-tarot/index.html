@@ -249,7 +249,7 @@
                 <h3>Google グループに参加する</h3>
                 <p>
                   下のボタンからテスター用 Google グループを開き、<strong>「グループに参加」</strong> をタップしてください。
-                  メールアドレスは他の参加者には公開されません。
+                  表示名はニックネーム等に変更してOK、メール通知のチェックも外して大丈夫です。メールアドレスは他の参加者には公開されません。
                 </p>
               </div>
               <a
@@ -396,12 +396,13 @@
             </p>
           </div>
           <a
-            href="#feedback"
-            class="btn btn-disabled"
+            href="https://docs.google.com/forms/d/e/1FAIpQLScQhzmvv5e2kw2A_etPXxeI-d4UfdQoKNIYjm7Eebp_BX2Qig/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
             id="btn-feedback-form"
-            aria-disabled="true"
           >
-            感想フォーム準備中（X のリプ・DM で受付中）
+            感想・不具合を送る（1分アンケート）
           </a>
         </div>
       </div>
@@ -490,8 +491,9 @@
 
   <script>
     (() => {
-      // ▼ Google フォーム作成後、ここに URL を貼るだけで感想ボタンが有効化されます
-      const FEEDBACK_FORM_URL = '';
+      // フィードバック用 Google フォーム URL
+      const FEEDBACK_FORM_URL =
+        'https://docs.google.com/forms/d/e/1FAIpQLScQhzmvv5e2kw2A_etPXxeI-d4UfdQoKNIYjm7Eebp_BX2Qig/viewform';
 
       if (FEEDBACK_FORM_URL) {
         const btn = document.getElementById('btn-feedback-form');
